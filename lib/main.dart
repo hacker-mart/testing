@@ -34,7 +34,7 @@ class HomePage extends StatelessWidget{
             Text("Enjoy your meal!"),
             Text("Don't forget to rate us!"),
             Text("Thank you for using our app!"),
-            Text("We hope you have a great experience!"),
+            Text("We hope you have a great experience! "),
           ],
         ),
       ),

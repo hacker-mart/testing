@@ -9,13 +9,11 @@ class MyApp extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return MaterialApp(
-      debugShowCheckedModeBanner: false,
-      home: HomePage(),
-    );
+    return MaterialApp(debugShowCheckedModeBanner: false, home: HomePage());
   }
 }
-class HomePage extends StatelessWidget{
+
+class HomePage extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
@@ -24,9 +22,7 @@ class HomePage extends StatelessWidget{
         backgroundColor: Colors.blue,
         title: const Text("Hi....I am Abir Shakhawat Nishan"),
       ),
-      body: const Center(
-        child: Text("Welcome to Food App!"),
-      ),
+      body: const Center(child: Text("Welcome to Food App! 2")),
     );
   }
 }

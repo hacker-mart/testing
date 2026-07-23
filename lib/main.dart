@@ -15,6 +15,7 @@ class MyApp extends StatelessWidget {
     );
   }
 }
+
 class HomePage extends StatelessWidget{
   @override
   Widget build(BuildContext context) {
@@ -25,7 +26,20 @@ class HomePage extends StatelessWidget{
         title: const Text("Hi....I am Abir Shakhawat Nishan"),
       ),
       body: const Center(
-        child: Text("Welcome to Food App!"),
+        child: Column(
+          mainAxisAlignment: MainAxisAlignment.center,
+          crossAxisAlignment: CrossAxisAlignment.center,
+          children: [
+            Text("Welcome to Food App!"),
+            Text("Enjoy your meal!"),
+            Text("Don't forget to rate us!"),
+            Text("Welcome to Food App!"),
+            Text("Enjoy your meal!"),
+            Text("Don't forget to rate us!"),
+            Text("Thank you for using our app!"),
+            Text("We hope you have a great experience!"),
+          ],
+        ),
       ),
     );
   }
